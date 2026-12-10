@@ -218,3 +218,4 @@ date,flag,core_score,core_phase,p1_1y,p2_1y,p3_1y,smh_weak,energy_rotation
 2026-12-05,YELLOW,4.0,2,65.08,18.25,16.67,True,True
 2026-12-08,YELLOW,5.0,2,64.68,18.65,16.67,True,True
 2026-12-09,YELLOW,6.0,2,64.29,19.05,16.67,True,True
+2026-12-10,RED,6.0,3,63.89,19.05,17.06,True,True
